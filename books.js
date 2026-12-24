@@ -21,7 +21,7 @@ const books = [
   },
   {
     id: 'reform-or-revolution', category: 'theory', pages: 172, priceCents: 1100,
-    isbn: '978-619-93996-1-3', dimensionsMm: '198х129', images: ['assets/rosa_korica_predna.png', 'assets/rosa_korica_zadna.png'],
+    isbn: '978-619-93996-1-3', dimensionsMm: '198х129', images: ['assets/rosa_korica_predna.png', 'assets/rosa_korica_zadna.png', ...Array.from({ length: 0 }, (_, index) => `assets/stasi-page-${String(index + 1).padStart(2, '0')}.webp`)],
     bg: {
       title: 'Социална реформа или революция?', author: 'Роза Люксембург',
       description: [
