@@ -33,7 +33,7 @@ const books = [
     en: {
       title: 'Reform or Revolution?', author: 'Rosa Luxemburg',
       description: [
-        
+         ' '
       ]
     }
   }
