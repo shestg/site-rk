@@ -18,5 +18,17 @@ const books = [
         'There is also a whole new section on what happened in the aftermath of unification, particularly to the economy. While unification brought East Germans access to a more affluent society, freedom to travel throughout the world and the end to an over-centralised political system, it also brought with it unemployment, social breakdown and loss of hope, particularly in the once thriving rural areas.'
       ]
     }
+  },
+  {
+    id: 'reform-or-revolution', category: 'theory', pages: 172, priceCents: 1100,
+    isbn: '978-619-93996-1-3', dimensionsMm: '198х129', images: ['assets/rosa_korica_predna.png', 'assets/rosa_korica_zadna.png',
+    bg: {
+      title: 'Социална реформа или революция?', author: 'Роза Люксембург',
+      description: [
+        '„Социална реформа или революция?“ отдавна е станала класическа творба сред марксистките кръгове на Запад. Писана през 1899 г. като полемика срещу реформисткото крило в Германската социалдемократическа партия, творбата остава актуална и днес, тъй като разяснява ролята на профсъюзите, демокрацията, кооперативите, както и основните разлики между днешната социалдемокрация и марксизма – вижданията им за класовата борба и ролята на социалните реформи.'
+        'Настоящото (първо) българско издание е снабдено с подробни бележки. То включва и приложение: Милиция и милитаризъм.'
+        'Роза Люксембург (1871-1919) е една от най-видните марксистки теоретици. Тя е сред основателите на Комунистическата партия на Германия и една от лидерите на Спартакисткото въстание. Позната е както с революционната си дейност и антивоенния си активизъм, така и с множеството си трудове, посветени на марксистката икономика и теория.'
+      ]
+    } 
   }
 ];
